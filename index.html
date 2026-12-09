@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KindBridge | Growing Together</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">♡ KindBridge</a>
+
+    <nav>
+      <a href="#home" data-key="home">Home</a>
+      <a href="#kids" data-key="kids">Kids Corner</a>
+      <a href="#golden" data-key="golden">Golden Corner</a>
+      <a href="#stories" data-key="stories">Stories</a>
+    </nav>
+
+    <select id="language" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="ta">தமிழ்</option>
+      <option value="te">తెలుగు</option>
+      <option value="ml">മലയാളം</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ar">العربية</option>
+      <option value="tl">Tanglish</option>
+    </select>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="tag" data-key="tag">A PLACE FOR EVERY GENERATION</span>
+        <h1 data-key="title">
+          Different generations.<br>
+          One beautiful connection.
+        </h1>
+        <p data-key="description">
+          Learn, share, play and grow together.
+          Everyone has something special to offer.
+        </p>
+        <a href="#activities" class="main-button" data-key="explore">
+          Explore KindBridge →
+        </a>
+      </div>
+      <div class="hero-art">
+        <div class="sun">☀</div>
+        <div class="art-emoji">👵🏻 💜 👧🏻</div>
+        <div class="art-caption">Together is better!</div>
+      </div>
+    </section>
+
+    <section class="section" id="activities">
+      <span class="tag" data-key="discover">DISCOVER</span>
+      <h2 data-key="where">Where would you like to go?</h2>
+
+      <div class="cards">
+        <article class="card kids" id="kids">
+          <div class="card-icon">🎨</div>
+          <h3 data-key="kids">Kids Corner</h3>
+          <p data-key="kidsDesc">
+            Play games, solve quizzes and discover new things.
+          </p>
+          <a href="#kids" data-key="visit">Explore →</a>
+        </article>
+
+        <article class="card golden" id="golden">
+          <div class="card-icon">🌻</div>
+          <h3 data-key="golden">Golden Corner</h3>
+          <p data-key="goldenDesc">
+            Learn technology through simple and friendly guides.
+          </p>
+          <a href="#golden" data-key="visit">Explore →</a>
+        </article>
+
+        <article class="card stories" id="stories">
+          <div class="card-icon">📖</div>
+          <h3 data-key="stories">Story Garden</h3>
+          <p data-key="storiesDesc">
+            Share memories, stories and life experiences.
+          </p>
+          <a href="#stories" data-key="visit">Explore →</a>
+        </article>
+
+        <article class="card kindness">
+          <div class="card-icon">💗</div>
+          <h3 data-key="kindness">Kindness Quest</h3>
+          <p data-key="kindnessDesc">
+            Complete small acts of kindness every day.
+          </p>
+          <a href="#kindness" data-key="visit">Explore →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="kindness-banner" id="kindness">
+      <div>
+        <span class="tag">A LITTLE KINDNESS</span>
+        <h2 data-key="quote">Small actions can create beautiful memories.</h2>
+        <p data-key="quoteDesc">
+          Listen, learn and make someone's day brighter.
+        </p>
+      </div>
+      <div class="heart-art">♡</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 KindBridge · <span data-key="footer">Growing together, with kindness.</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
