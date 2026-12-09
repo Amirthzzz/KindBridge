@@ -183,3 +183,4 @@ const savedLanguage = localStorage.getItem("kindbridge-language") || "en";
 
 languageSelect.value = savedLanguage;
 changeLanguage(savedLanguage);
+
