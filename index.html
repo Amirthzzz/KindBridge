@@ -1,133 +1,389 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description" content="KindBridge connects generations through learning, sharing, stories and kindness.">
+
     <title>KindBridge | Connecting Hearts</title>
 
+    <!-- CSS CONNECTION -->
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <!-- Explore Features -->
+    <!-- ========================= -->
+    <!-- NAVIGATION BAR -->
+    <!-- ========================= -->
 
-    <section class="features" id="features">
+    <header class="header">
 
-        <h2>Explore KindBridge 💚</h2>
+        <nav class="navbar">
 
-        <p class="feature-intro">
-            Discover, learn, share and spread kindness!
-        </p>
-
-        <div class="feature-container">
-
-            <a href="#kids" class="feature-card">
-                <h3>🎮 Kids Corner</h3>
-                <p>Enjoy fun quizzes and learning games.</p>
-                <span>Explore →</span>
+            <a href="#home" class="logo">
+                💚 KindBridge
             </a>
 
-            <a href="#golden" class="feature-card">
-                <h3>🌻 Golden Corner</h3>
-                <p>Discover simple technology and activities.</p>
-                <span>Explore →</span>
+            <div class="nav-links">
+
+                <a href="#home" data-key="home">Home</a>
+
+                <a href="#kids" data-key="kids">Kids Corner</a>
+
+                <a href="#golden" data-key="golden">Golden Corner</a>
+
+                <a href="#stories" data-key="stories">Story Garden</a>
+
+                <a href="#kindness" data-key="kindness">Kindness Quest</a>
+
+            </div>
+
+            <!-- LANGUAGE SELECTOR -->
+
+            <select id="language" aria-label="Select website language">
+
+                <option value="en">English</option>
+                <option value="ta">தமிழ்</option>
+                <option value="te">తెలుగు</option>
+                <option value="ml">മലയാളം</option>
+                <option value="hi">हिन्दी</option>
+                <option value="ar">العربية</option>
+                <option value="tl">Tanglish</option>
+
+            </select>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ========================= -->
+    <!-- HOME / HERO SECTION -->
+    <!-- ========================= -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-tag" data-key="tag">
+                    A PLACE FOR EVERY GENERATION
+                </p>
+
+                <h1 data-key="title">
+                    Different generations.
+                    One beautiful connection.
+                </h1>
+
+                <p class="hero-description" data-key="description">
+                    Learn, share, play and grow together.
+                    Everyone has something special to offer.
+                </p>
+
+                <a href="#features" class="hero-button" data-key="explore">
+                    Explore KindBridge →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- EXPLORE FEATURES -->
+        <!-- ========================= -->
+
+        <section class="features" id="features">
+
+            <p class="section-tag" data-key="discover">
+                DISCOVER
+            </p>
+
+            <h2 data-key="where">
+                Where would you like to go?
+            </h2>
+
+            <div class="feature-container">
+
+                <!-- KIDS CORNER -->
+
+                <a href="#kids" class="feature-card">
+
+                    <div class="feature-icon">🎮</div>
+
+                    <h3 data-key="kids">
+                        Kids Corner
+                    </h3>
+
+                    <p data-key="kidsDesc">
+                        Play games, solve quizzes and discover new things.
+                    </p>
+
+                    <span data-key="visit">
+                        Explore →
+                    </span>
+
+                </a>
+
+
+                <!-- GOLDEN CORNER -->
+
+                <a href="#golden" class="feature-card">
+
+                    <div class="feature-icon">🌻</div>
+
+                    <h3 data-key="golden">
+                        Golden Corner
+                    </h3>
+
+                    <p data-key="goldenDesc">
+                        Learn technology through simple and friendly guides.
+                    </p>
+
+                    <span data-key="visit">
+                        Explore →
+                    </span>
+
+                </a>
+
+
+                <!-- STORY GARDEN -->
+
+                <a href="#stories" class="feature-card">
+
+                    <div class="feature-icon">📖</div>
+
+                    <h3 data-key="stories">
+                        Story Garden
+                    </h3>
+
+                    <p data-key="storiesDesc">
+                        Share memories, stories and life experiences.
+                    </p>
+
+                    <span data-key="visit">
+                        Explore →
+                    </span>
+
+                </a>
+
+
+                <!-- KINDNESS QUEST -->
+
+                <a href="#kindness" class="feature-card">
+
+                    <div class="feature-icon">💚</div>
+
+                    <h3 data-key="kindness">
+                        Kindness Quest
+                    </h3>
+
+                    <p data-key="kindnessDesc">
+                        Complete small acts of kindness every day.
+                    </p>
+
+                    <span data-key="visit">
+                        Explore →
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- KIDS CORNER -->
+        <!-- ========================= -->
+
+        <section class="feature-page" id="kids">
+
+            <h2>🎮 Kids Corner</h2>
+
+            <p>
+                Welcome to Kids Corner!
+                Learn new things through fun activities and quizzes.
+            </p>
+
+            <div class="activity-box">
+
+                <h3>🧠 Quick Quiz</h3>
+
+                <p>Which planet is known as the Red Planet?</p>
+
+                <details>
+                    <summary>Show Answer</summary>
+                    <p>Correct Answer: Mars! 🌍</p>
+                </details>
+
+            </div>
+
+            <a href="#features" class="back-link">
+                ← Back to Features
             </a>
 
-            <a href="#stories" class="feature-card">
-                <h3>📖 Story Garden</h3>
-                <p>Read and share interesting stories.</p>
-                <span>Explore →</span>
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- GOLDEN CORNER -->
+        <!-- ========================= -->
+
+        <section class="feature-page" id="golden">
+
+            <h2>🌻 Golden Corner</h2>
+
+            <p>
+                Discover simple technology, useful tips
+                and interesting activities.
+            </p>
+
+            <div class="activity-box">
+
+                <h3>💡 Technology Corner</h3>
+
+                <p>
+                    Did you know? Solar panels convert sunlight
+                    into electrical energy!
+                </p>
+
+                <p>
+                    Technology makes everyday life easier.
+                </p>
+
+            </div>
+
+            <a href="#features" class="back-link">
+                ← Back to Features
             </a>
 
-            <a href="#kindness" class="feature-card">
-                <h3>💚 Kindness Quest</h3>
-                <p>Complete daily kindness challenges.</p>
-                <span>Explore →</span>
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- STORY GARDEN -->
+        <!-- ========================= -->
+
+        <section class="feature-page" id="stories">
+
+            <h2>📖 Story Garden</h2>
+
+            <p>
+                Every story has a beautiful lesson to teach us.
+            </p>
+
+            <div class="activity-box">
+
+                <h3>🌱 The Little Seed</h3>
+
+                <p>
+                    A little seed was planted in the soil.
+                    With sunlight, water and patience,
+                    it slowly grew into a beautiful tree.
+                </p>
+
+                <p>
+                    <strong>Moral:</strong>
+                    Small beginnings can create beautiful results.
+                </p>
+
+            </div>
+
+            <a href="#features" class="back-link">
+                ← Back to Features
             </a>
 
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- Kids Corner -->
+        <!-- ========================= -->
+        <!-- KINDNESS QUEST -->
+        <!-- ========================= -->
 
-    <section class="feature-page" id="kids">
+        <section class="feature-page" id="kindness">
 
-        <h2>🎮 Kids Corner</h2>
+            <h2>💚 Kindness Quest</h2>
 
-        <p>
-            Welcome to Kids Corner!
-            Explore fun learning activities, quizzes and games.
+            <p>
+                Make someone's day better with small acts of kindness.
+            </p>
+
+            <div class="activity-box">
+
+                <h3>🌟 Today's Challenge</h3>
+
+                <p>
+                    Say something kind to someone today.
+                </p>
+
+                <p>
+                    Small acts of kindness create big happiness!
+                </p>
+
+            </div>
+
+            <a href="#features" class="back-link">
+                ← Back to Features
+            </a>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- INSPIRATIONAL QUOTE -->
+        <!-- ========================= -->
+
+        <section class="quote-section">
+
+            <h2 data-key="quote">
+                Small actions can create beautiful memories.
+            </h2>
+
+            <p data-key="quoteDesc">
+                Listen, learn and make someone's day brighter.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer class="footer">
+
+        <h3>💚 KindBridge</h3>
+
+        <p data-key="footer">
+            Growing together, with kindness.
         </p>
 
-        <a href="#features" class="back-link">
-            ← Back to Features
-        </a>
-
-    </section>
-
-
-    <!-- Golden Corner -->
-
-    <section class="feature-page" id="golden">
-
-        <h2>🌻 Golden Corner</h2>
-
         <p>
-            Explore technology, useful tips,
-            creative ideas and interesting activities.
+            © 2026 KindBridge. All Rights Reserved.
         </p>
 
-        <a href="#features" class="back-link">
-            ← Back to Features
-        </a>
-
-    </section>
+    </footer>
 
 
-    <!-- Story Garden -->
+    <!-- ========================= -->
+    <!-- JAVASCRIPT CONNECTION -->
+    <!-- ========================= -->
 
-    <section class="feature-page" id="stories">
-
-        <h2>📖 Story Garden</h2>
-
-        <p>
-            Discover interesting stories,
-            share memories and enjoy reading.
-        </p>
-
-        <a href="#features" class="back-link">
-            ← Back to Features
-        </a>
-
-    </section>
-
-
-    <!-- Kindness Quest -->
-
-    <section class="feature-page" id="kindness">
-
-        <h2>💚 Kindness Quest</h2>
-
-        <p>
-            Complete small daily challenges
-            and spread happiness through kindness.
-        </p>
-
-        <a href="#features" class="back-link">
-            ← Back to Features
-        </a>
-
-    </section>
-
+    <script src="script.js" defer></script>
 
 </body>
+
 </html>
+
 
   
 
