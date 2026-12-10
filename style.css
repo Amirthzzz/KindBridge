@@ -1,188 +1,248 @@
 
-/* GENERAL SETTINGS */
+/* =========================
+   HEADER AND NAVIGATION
+========================= */
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.header {
+    width: 100%;
+    background: #ffffff;
+    padding: 18px 6%;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 25px;
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #F5F7F5;
-    color: #263B32;
-    line-height: 1.6;
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #176b4d;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #263b32;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #159565;
+}
+
+#language {
+    padding: 9px 12px;
+    border: 1px solid #b8d8c5;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
 }
 
 
-/* FEATURES DASHBOARD */
+/* =========================
+   HERO SECTION
+========================= */
 
-.features {
-    padding: 65px 8%;
+.hero {
+    min-height: 430px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
+    background: linear-gradient(
+        135deg,
+        #e3f5e9,
+        #e8efff,
+        #fff4df
+    );
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-tag {
+    color: #268a70;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    color: #176b4d;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #52685d;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #176b4d;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background: #0b4932;
+}
+
+
+/* =========================
+   FEATURE CONTENT
+========================= */
+
+.section-tag {
+    color: #268a70;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
 }
 
 .features h2 {
-    font-size: 34px;
-    color: #176B4D;
-    margin-bottom: 10px;
+    color: #176b4d;
+    margin-bottom: 30px;
+    font-size: 32px;
 }
 
-.feature-intro {
-    color: #687B70;
-    margin-bottom: 35px;
-    font-size: 17px;
-}
-
-
-/* FEATURE CARDS */
-
-.feature-container {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-    max-width: 1000px;
-    margin: auto;
-}
-
-.feature-card {
-    display: block;
-    padding: 30px;
-    border-radius: 18px;
-    background: white;
-    color: #263B32;
-    text-decoration: none;
-    border: 1px solid #E1EAE3;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
-}
-
-.feature-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-}
-
-.feature-card h3 {
-    font-size: 23px;
-    color: #176B4D;
+.feature-icon {
+    font-size: 35px;
     margin-bottom: 12px;
 }
-
-.feature-card p {
-    margin-bottom: 15px;
-}
-
-.feature-card span {
-    display: inline-block;
-    font-weight: bold;
-    color: #268A70;
-}
-
-
-/* FEATURE CONTENT SECTIONS */
 
 .feature-page {
-    padding: 60px 25px;
-    margin: 30px auto;
-    max-width: 1000px;
-    border-radius: 20px;
-    text-align: center;
-    scroll-margin-top: 25px;
-    background: white;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    min-height: 300px;
+    scroll-margin-top: 100px;
 }
-
-.feature-page h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
-    color: #176B4D;
-}
-
-.feature-page > p {
-    margin-bottom: 12px;
-}
-
-
-/* ACTIVITY BOX */
 
 .activity-box {
-    background: #F0F7F2;
-    padding: 25px;
-    margin: 25px auto;
     max-width: 650px;
-    border-radius: 15px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #edf7f0;
+    border-radius: 18px;
 }
 
 .activity-box h3 {
-    color: #176B4D;
+    color: #176b4d;
     margin-bottom: 12px;
 }
 
+.activity-box details {
+    margin-top: 15px;
+    cursor: pointer;
+}
 
-/* BUTTONS */
+.activity-box summary {
+    color: #176b4d;
+    font-weight: bold;
+}
 
-.activity-button,
 .back-link {
     display: inline-block;
-    padding: 11px 22px;
-    margin-top: 15px;
-    background: #176B4D;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: #176b4d;
     color: white;
-    border-radius: 25px;
     text-decoration: none;
-    transition: 0.3s;
-}
-
-.activity-button:hover,
-.back-link:hover {
-    background: #0B4932;
+    border-radius: 25px;
 }
 
 
-/* QUIZ ANSWER */
+/* =========================
+   QUOTE SECTION
+========================= */
 
-.answer {
-    margin-top: 15px;
-    font-weight: bold;
-    color: #176B4D;
-}
-
-
-/* FOOTER */
-
-footer {
-    padding: 25px;
+.quote-section {
+    padding: 65px 8%;
     text-align: center;
-    background: #176B4D;
-    color: white;
-    margin-top: 40px;
+    background: #e8f5ec;
+    color: #176b4d;
+}
+
+.quote-section h2 {
+    margin-bottom: 15px;
 }
 
 
-/* MOBILE RESPONSIVENESS */
+/* =========================
+   FOOTER
+========================= */
 
-@media (max-width: 600px) {
+.footer {
+    padding: 30px 15px;
+    background: #176b4d;
+    color: white;
+    text-align: center;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin: 8px 0;
+}
+
+
+/* =========================
+   ARABIC SUPPORT
+========================= */
+
+body.rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+body.rtl .navbar {
+    direction: rtl;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
 
     .feature-container {
         grid-template-columns: 1fr;
-    }
-
-    .features h2 {
-        font-size: 27px;
-    }
-
-    .feature-page h2 {
-        font-size: 24px;
-    }
-
-    .feature-card {
-        padding: 22px;
     }
 
 }
